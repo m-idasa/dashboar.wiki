@@ -1,1 +1,1 @@
-Welcome to the dashboar wiki!
+Welcome to the Farsi wiki!
